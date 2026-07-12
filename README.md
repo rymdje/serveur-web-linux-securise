@@ -1,8 +1,8 @@
 # Serveur web Linux sécurisé - Debian 13
 
-## Le contexte
+Projet perso pour m'entraîner sur Linux, parce qu'en entreprise on retrouve presque toujours du Windows ET du Linux côte à côte.
 
-Ce serveur vient compléter mon premier projet. Mon entreprise fictive Datalex avait déjà un serveur Windows, là je lui ajoute un serveur Linux qui héberge un site web interne. C'est réaliste : la plupart des sites tournent sous Linux.
+L'idée : monter un serveur web sous Debian et le sécuriser correctement, comme un vrai serveur d'entreprise. Le tout en ligne de commande, sans interface graphique, comme le sont la plupart des serveurs.
 
 ## Ce que j'ai utilisé
 
